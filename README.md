@@ -8,7 +8,8 @@ Repositori ini digunakan sebagai archive penugasan mata kuliah Pemrograman Berba
 ## Daftar tugas
 
 - `latihan_crud` : latihan CRUD data article
-- `latihan_php3` : project daily journal lanjutan dari web UTS (read, create, update, delete data article)
+- `latihan_jqueryajax` : latihan JQuery AJAX
+- `latihan_php3` : project daily journal lanjutan dari web UTS (read, create, update, delete, dan search data article dengan JQuery AJAX)
 
 ## Cara menjalankan
 

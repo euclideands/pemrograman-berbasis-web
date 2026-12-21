@@ -19,6 +19,7 @@ if (!isset($_SESSION['username'])) {
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" />
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 	<style>
 		:root {
 			--bs-body-font-family: "Montserrat", sans-serif;
